@@ -151,4 +151,4 @@ The file named in the link must exist inside `assets/`, including the same capit
 
 ## License
 
-This template is available under the [MIT License](LICENSE). The default copyright holder is the template's contributors; you may replace it with the creator's name before sharing the repository.
+This template is available under the [MIT License](LICENSE). The default copyright holder is the template's contributors; you may replace it with the creator's name before sharing the repository. 
